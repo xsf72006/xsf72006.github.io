@@ -1,0 +1,41 @@
+---
+import { type Language, type Work, galleryPath, mediaUrl } from '../../lib/gallery';
+import LanguageSwitch from './LanguageSwitch.astro';
+import Title from './Title.astro';
+
+interface Props { works: Work[]; lang: Language }
+const { works, lang } = Astro.props;
+const multipleArtists = new Set(works.map(work => work.data.artist)).size > 1;
+
+// Group adjacent prints by combined aspect ratio, keeping each image uncropped.
+const rows: Work[][] = [];
+let ratio = 0;
+for (const work of works) {
+  if (ratio === 0) rows.push([]);
+  const row = rows[rows.length - 1];
+  row.push(work);
+  ratio += work.data.size[0] / work.data.size[1];
+  if (ratio >= 2.45 || row.length === 3) ratio = 0;
+}
+---
+<header class="gallery-top">
+  <h1>{lang === 'en' ? 'Gallery' : '藝廊'}</h1>
+  <LanguageSwitch {lang} />
+</header>
+{rows.map((row, i) => (
+  <div class="print-row">
+    {row.map(work => {
+      const { data, id } = work;
+      const [width, height] = data.size;
+      return (
+        <a class="print" href={galleryPath(lang, id)}
+          style={{ '--ratio': width / height }}>
+          <img width={width} height={height} src={mediaUrl(id, 'thumb.webp')}
+            alt={data[lang].alt} loading={i ? 'lazy' : 'eager'} />
+          <h2><Title {work} {lang} /></h2>
+          <p>{multipleArtists && <span>{data.artist} · </span>}{data[lang].medium} · {data.year}</p>
+        </a>
+      );
+    })}
+  </div>
+))}

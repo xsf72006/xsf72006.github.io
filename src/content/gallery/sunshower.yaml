@@ -1,0 +1,33 @@
+draft: false
+order: 5
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: Sunshower
+  zh: 太陽雨
+original:
+  lang: ja
+  title: 天気雨
+  note: 東京の横断歩道を、朱の傘が一本、渡っていく。見る角度によって、六曲の屏風に映る光が変わる。
+en:
+  medium: Interactive digital folding screen
+  alt: A vermilion parasol stands out among clear and indigo umbrellas on a wet crossing painted across six folding panels.
+  about: A Tokyo street gleams in a sunshower. As the viewer moves past the digital screen, light travels across the wet zebra crossing.
+  statement: In Japan a sunshower is sometimes called a fox’s wedding. I wondered where the wedding procession would cross the road in Tokyo today.
+  process: I stretched an AI-generated painting across six virtual panels. My lighting program reflects the room’s high windows in the silver road.
+zh:
+  medium: 互動數碼屏風
+  alt: 屏風上，行人撐着透明和深藍色的傘走過濕漉漉的斑馬線。傘群中有一把朱紅色的和傘。
+  about: 東京下起太陽雨。沿着這座數碼屏風走過，斑馬線上的反光也隨着觀看的角度移動。
+  statement: 日本人有時把太陽雨叫做「狐狸嫁女」。我在想，這支迎親隊伍來到今天的東京，會在哪裏過馬路？
+  process: 我把人工智能生成的畫鋪在六幅相連的屏板上，再用程式讓室內高窗的倒影落在銀色的路面上。
+size: [2160, 1215]
+reader:
+  en: Enter the room
+  zh: 走進房間
+  hint:
+    en: Drag to move around the screen. Double-tap or double-click to step closer.
+    zh: 拖動畫面轉換視角，輕按兩下走近屏風。
+editions:
+  - { file: film.mp4, en: Silent film · 24 seconds, zh: 無聲短片 · 24 秒 }
+  - { file: crossing.webp, en: The flat painting, zh: 屏風原畫 }

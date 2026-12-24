@@ -1,0 +1,29 @@
+draft: false
+order: 3
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: In His Name
+  zh: 以他之名
+en:
+  medium: Interactive typographic portrait
+  alt: Against a red sun, Paul Atreides lowers his head. Tiny rows of lettering form his blue eye and golden scarf.
+  about: This unofficial memorial has no affiliation with the Dune films. All 61,000 names are fictional, as are the 61 people who tell their stories.
+  statement: I wanted to make it difficult to hold the Emperor’s face in view while reading a single name. One person in every thousand gets to speak.
+  process: I set the names in 793 lines, sampling each letter’s colour from an AI-generated portrait study.
+zh:
+  medium: 互動文字肖像
+  alt: 紅日下，保羅垂着頭。湊近看，藍色的眼睛和金色的圍巾都是由一行行細字排成的。
+  about: 這件非官方紀念作品與《沙丘》電影系列的製作方沒有關聯。畫中 61,000 個名字，連同講述往事的 61 個人，都是虛構的。
+  statement: 我想讓人走近一點，近得可以讀清楚一個名字，卻看不全皇帝的臉。每一千人之中，有一個人開口說話。
+  process: 我把所有名字排成 793 行。每個字母的顏色，都取自一幅由人工智能生成的肖像習作上相應的位置。
+size: [1728, 2592]
+reader:
+  en: Explore the portrait
+  zh: 細看肖像
+  hint:
+    en: Drag across the portrait to read the names. Use the arrows to move between memories.
+    zh: 在肖像上拖動，細看每個名字。用左右方向鍵翻閱不同的回憶。
+editions:
+  - { file: portrait.pdf, en: Typographic print, zh: 文字肖像 }
+  - { file: the-uncounted.pdf, en: The Uncounted · 61 memories, zh: 《未曾點算的人》 · 61 段回憶 }

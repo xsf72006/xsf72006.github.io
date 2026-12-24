@@ -1,0 +1,182 @@
+/* The page is quiet around the work. A row shares one horizon even when
+   its pictures have very different proportions. */
+.gallery { padding-block-start: var(--space-8); }
+.gallery-top, .work-heading, .film figcaption, .work-nav {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+}
+.gallery-top { margin-bottom: var(--space-8); }
+.gallery h1, .gallery .print h2, .work-nav a {
+  font-family: var(--stack-serif);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--leading-snug);
+}
+.gallery h1 { font-size: var(--text-article-headline); }
+.gallery-language, .all-works {
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-wide);
+}
+.gallery-language { display: flex; gap: var(--space-4); white-space: nowrap; }
+.gallery-language a, .all-works, .print, .work-nav a { text-decoration: none; }
+.gallery-language a, .all-works { padding-block: var(--space-2); }
+.gallery-language a[aria-current] {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: var(--border-width-bold);
+  text-underline-offset: var(--space-2);
+}
+.gallery .other-title {
+  display: inline-block;
+  color: var(--color-ink-soft);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-regular);
+  letter-spacing: var(--tracking-normal);
+  margin-inline-start: var(--space-3);
+}
+.gallery .print-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-6);
+  margin-bottom: var(--space-12);
+}
+.gallery .print {
+  flex: var(--ratio) 1 0;
+  min-width: 0;
+  display: block;
+}
+.gallery .print:only-child { max-width: var(--measure-reading); }
+.gallery .print img, .gallery .plate img {
+  width: 100%;
+  outline: var(--border-width) solid var(--color-rule-soft);
+}
+.gallery .print h2 { margin-top: var(--space-4); font-size: var(--text-xl); }
+.gallery .print p, .film figcaption, .reader-hint {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-ink-soft);
+  margin-top: var(--space-1);
+}
+.gallery .print:is(:focus-visible,:hover) img { outline-color: var(--color-accent); }
+
+.work-heading { margin-bottom: var(--space-6); }
+.work-heading p { color: var(--color-ink-soft); }
+.gallery .work-heading .other-title { font-size: var(--text-xl); margin-inline-start: var(--space-4); }
+.gallery .film video, .gallery .reader img, .gallery .plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 75svh;
+  object-fit: contain;
+}
+.gallery .film video { background: var(--color-code-bg); }
+.gallery .film figcaption { margin-top: var(--space-3); }
+.gallery .plate { display: block; }
+.gallery .sequence { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
+.gallery .reader { display: block; text-align: center; text-decoration: none; }
+.gallery .reader > span {
+  display: inline-block;
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-size: var(--text-base);
+  margin-block-start: var(--space-4);
+  padding: var(--space-3) var(--space-6);
+}
+.gallery .reader:is(:hover,:focus-visible) > span { background: var(--color-accent); }
+.gallery .reader-hint { text-align: center; margin-top: var(--space-3); }
+#reading-room {
+  margin: auto;
+  padding: 0;
+  width: 100%;
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  border: none;
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+}
+#reading-room[open] { display: flex; flex-direction: column; }
+body:has(#reading-room[open]) { overflow: hidden; }
+#reading-room form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: var(--space-4);
+  gap: var(--space-2);
+}
+#reading-room button {
+  padding: var(--space-3) var(--space-2);
+  font: inherit;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+#reading-room button:is(:hover,:focus-visible) { color: var(--color-accent); }
+#reading-room iframe { width: 100%; flex: 1; min-height: 0; border: none; }
+.work-text {
+  display: grid;
+  grid-template-columns: minmax(0, var(--measure-reading)) minmax(var(--measure-margin), 1fr);
+  gap: var(--space-12);
+  margin-block: var(--space-12) var(--space-16);
+}
+.work-text .reading {
+  font-family: var(--stack-serif);
+  font-size: var(--text-reading);
+  line-height: var(--leading-reading);
+}
+.work-text .about, .work-text .original { white-space: pre-line; }
+.work-text .original {
+  margin-bottom: var(--space-4);
+  color: var(--color-ink-soft);
+  line-height: var(--leading-loose);
+}
+.work-text h2 {
+  font: var(--weight-medium) var(--text-lg)/var(--leading-snug) var(--stack-sans);
+  margin-bottom: var(--space-3);
+}
+.work-text .reading h2 { margin-top: var(--space-8); }
+.work-text ul { list-style: none; }
+.work-text li { border-top: var(--border-width) solid var(--color-rule-soft); }
+.work-text li a {
+  display: block;
+  text-decoration: none;
+  padding-block: var(--space-3);
+}
+.work-text li a span {
+  display: block;
+  font-family: var(--stack-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-ink-soft);
+}
+.work-nav {
+  border-top: var(--border-width) solid var(--color-rule);
+  padding-block-start: var(--space-6);
+  flex-wrap: nowrap;
+}
+.work-nav a { font-size: var(--text-xl); overflow-wrap: anywhere; }
+.work-nav a[rel="next"] { margin-inline-start: auto; text-align: end; }
+.work-nav .eyebrow { display: block; margin-bottom: var(--space-2); }
+:lang(zh-Hant) .gallery :is(h1, h2, .work-nav a) {
+  font-weight: var(--weight-regular);
+  letter-spacing: var(--tracking-wide);
+}
+:lang(zh-Hant) .work-text .reading {
+  line-height: var(--leading-loose);
+  font-weight: var(--weight-light);
+  letter-spacing: var(--tracking-wide);
+}
+@media (max-width: 760px) {
+  .gallery .print-row, .work-text, .gallery .sequence { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .gallery .print-row { gap: var(--space-8); margin-bottom: var(--space-8); }
+  .gallery .print h2 { margin-top: var(--space-3); }
+  .gallery .print img { max-height: 70svh; object-fit: contain; outline: none; }
+  .gallery-top { margin-bottom: var(--space-6); }
+  .work-heading { gap: var(--space-2); }
+  .work-text { gap: var(--space-8); margin-block: var(--space-8); }
+  .work-nav a { font-size: var(--text-lg); }
+}

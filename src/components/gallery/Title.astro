@@ -1,0 +1,10 @@
+---
+import type { Language, Work } from '../../lib/gallery';
+interface Props { work: Work; lang: Language }
+const { work: {data: {title, original}}, lang } = Astro.props;
+const zh = lang === 'zh';
+---
+<span lang={zh ? 'zh-Hant' : 'en'}>{title[lang]}</span>
+{zh && <span class="other-title" lang="en">{title.en}</span>}
+{original && (!zh || original.lang !== 'zh-Hant') &&
+  <span class="other-title" lang={original.lang}>{original.title}</span>}

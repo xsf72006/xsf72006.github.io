@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GalleryIndex from '../../components/gallery/Index.astro';
+import Artwork from '../../components/gallery/Artwork.astro';
+import { getGallery, galleryPath, mediaUrl, galleryPreview, type Language, type Work } from '../../lib/gallery';
+import '../../styles/gallery.css';
+
+export async function getStaticPaths() {
+  const works = await getGallery();
+  if (!works.length) return [];
+  return (['en', 'zh'] as const).flatMap(lang =>
+    [undefined, ...works].map(work => ({
+      params: { path: [lang === 'zh' && 'zh', work?.id].filter(Boolean).join('/') || undefined },
+      props: { lang, works, work },
+    }))
+  );
+}
+
+interface Props { lang: Language; works: Work[]; work?: Work }
+const { lang, works, work } = Astro.props;
+const zh = lang === 'zh';
+const heading = zh ? '藝廊' : 'Gallery';
+const description = work?.data[lang].about ?? (zh ? '人工智能藝術作品。' : 'A collection of AI artworks.');
+const title = [work?.data.title[lang], heading, 'shaofeng.page'].filter(Boolean).join(' · ');
+---
+<BaseLayout title={title} description={description} section="gallery" lang={zh ? 'zh-Hant' : 'en'}
+  ogImage={mediaUrl((work ?? works[0]).id, 'thumb.webp')}>
+  <Fragment slot="head">
+    {galleryPreview && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="alternate" hreflang="en" href={new URL(galleryPath('en', work?.id), Astro.site)} />
+    <link rel="alternate" hreflang="zh-Hant" href={new URL(galleryPath('zh', work?.id), Astro.site)} />
+  </Fragment>
+  <main class="gallery wrap" id="main">
+    {work ? <Artwork {work} {works} {lang} /> : <GalleryIndex {works} {lang} />}
+  </main>
+</BaseLayout>

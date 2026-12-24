@@ -1,0 +1,32 @@
+draft: false
+order: 6
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: One Beat Late
+  zh: 慢一拍
+original:
+  lang: ko
+  title: 한 박자 늦게
+  note: 까치가 지휘봉을 내릴 때마다 호랑이는 꼭 한 박자씩 늦는다.
+en:
+  medium: Paper animation disc
+  alt: A wide-eyed tiger looks up at a magpie perched on his head with a baton in its beak.
+  about: A pair from Korean folk painting meet for a music lesson on a silent paper record. The magpie conducts. The tiger comes in one beat late.
+  statement: I gave the tiger the part of the pupil. It takes courage to be bad at something and start again in front of your teacher.
+  process: I used AI to evoke torn mulberry paper on the sleeve. For the disc, I drew twelve poses in vector shapes, designed to come alive in a mirror.
+zh:
+  medium: 紙製動畫轉盤
+  alt: 老虎瞪圓雙眼往上望，頭頂站着一隻喜鵲，嘴裏銜着指揮棒。
+  about: 這張無聲的紙唱片，給韓國民畫裏的老虎安排了一堂音樂課。喜鵲打拍子，老虎總是慢一拍。
+  statement: 我讓老虎當學生。學得不好，還要當着老師的面從頭再來，得有點勇氣。
+  process: 我用人工智能模仿桑皮紙撕開的質感，設計唱片封套。再用向量圖畫出十二個動作，沿轉盤排成一圈，讓人透過窄縫看鏡裏的動畫。
+size: [1254, 1254]
+film:
+  file: disc.mp4
+  poster: record.webp
+  en: The disc in motion · Silent loop
+  zh: 轉動中的紙唱片 · 無聲循環播放
+  loop: true
+editions:
+  - { file: disc.pdf, en: Print the sleeve and disc, zh: 印製封套及紙唱片 }

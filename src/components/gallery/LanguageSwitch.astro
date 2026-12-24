@@ -1,0 +1,9 @@
+---
+import { galleryPath, type Language } from '../../lib/gallery';
+interface Props { lang: Language; id?: string }
+const { lang, id } = Astro.props;
+---
+<nav class="gallery-language" aria-label={lang === 'zh' ? '語言' : 'Language'}>
+  <a href={galleryPath('en', id)} lang="en" hreflang="en" aria-current={lang === 'en' ? 'page' : undefined}>English</a>
+  <a href={galleryPath('zh', id)} lang="zh-Hant" hreflang="zh-Hant" aria-current={lang === 'zh' ? 'page' : undefined}>繁體中文</a>
+</nav>

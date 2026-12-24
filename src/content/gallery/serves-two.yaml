@@ -1,0 +1,28 @@
+draft: false
+order: 2
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: Serves Two
+  zh: 二人份
+en:
+  medium: Interactive fiction
+  alt: A slice slides out of a pineapple upside-down cake beside June’s recipe on the Monday card.
+  about: Six recipe cards tell a story over a week in June 1956. A stencil slips over each card, leaving a few words in view.
+  statement: I liked the idea of writing a letter that could sit in plain sight on a kitchen table. Even the number of cherries has to sound quite ordinary.
+  process: I generated the six food illustrations together using AI. I typeset each recipe around the same four openings for the screen and paper editions.
+zh:
+  medium: 互動小說
+  alt: 星期一的食譜卡上，左邊的菠蘿反轉蛋糕切開了一角，右邊印着 June 的食譜。
+  about: 故事發生在 1956 年 6 月，從星期一到星期六，每天一張食譜卡。把鏤空的紙板蓋上去，每張卡便只露出幾個字。
+  statement: 我想寫一封可以大大方方攤在廚房桌上的信。讀起來就像平日教人做蛋糕，叮囑一句，每圈菠蘿中間放一粒車厘子。
+  process: 我用人工智能一次過生成六幅食物插畫，再按紙板上四個開口的位置逐張排版。網頁版和印刷版沿用同一套版面。
+size: [1224, 830]
+reader:
+  en: Read the cards
+  zh: 翻閱食譜卡
+  hint:
+    en: Choose a day, then place the stencil over the recipe.
+    zh: 選一天，再按「Place stencil」，把紙板蓋在食譜上。
+editions:
+  - { file: recipes.pdf, en: Cards and stencil, zh: 食譜卡及鏤空紙板 }
