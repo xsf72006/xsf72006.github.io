@@ -1,0 +1,39 @@
+---
+import { type Language, type Work, mediaUrl } from '../../lib/gallery';
+interface Props { work: Work; lang: Language; reader: NonNullable<Work['data']['reader']> }
+const { work: { id, data }, lang, reader } = Astro.props;
+const [width, height] = data.size;
+const title = data.title[lang];
+---
+<a class="reader" href={mediaUrl(id, 'read.html')} aria-describedby="reader-hint">
+  <img src={mediaUrl(id, 'art.webp')} width={width} height={height} alt={data[lang].alt} />
+  <span>{reader[lang]} <span aria-hidden="true">↗</span></span>
+</a>
+<p class="reader-hint" id="reader-hint">{reader.hint[lang]}</p>
+
+<dialog id="reading-room" aria-label={title}>
+  <form method="dialog">
+    <span>{title}</span>
+    <button type="submit">{lang === 'zh' ? '關閉' : 'Close'} ×</button>
+  </form>
+  <iframe title={title} sandbox="allow-scripts"></iframe>
+</dialog>
+<script>
+  const link = document.querySelector<HTMLAnchorElement>('.reader');
+  const room = document.querySelector<HTMLDialogElement>('#reading-room');
+  const frame = room?.querySelector('iframe');
+  if (link && room?.showModal && frame) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      frame.src = link.href;
+      room.showModal();
+      frame.focus({ preventScroll: true });
+    });
+    room.addEventListener('close', () => {
+      frame.removeAttribute('src');
+      link.focus({ preventScroll: true });
+    });
+  }
+</script>

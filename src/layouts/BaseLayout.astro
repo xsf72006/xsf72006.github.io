@@ -1,12 +1,13 @@
 ---
 import '../styles/site.css';
+import { galleryPath, getGallery } from '../lib/gallery';
 
 interface Props {
   title: string;
   description: string;
   /** Document language. Defaults to English; travelogues pass 'zh-Hant'. */
   lang?: string;
-  /** Nav section to mark current: 'travel' | 'writing' | 'projects' | 'about'. */
+  /** Nav section to mark current. */
   section?: string;
   /** Root-relative path of a hero image, turned into an absolute og:image. */
   ogImage?: string;
@@ -25,11 +26,14 @@ const {
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImageUrl = ogImage ? new URL(ogImage, Astro.site).href : undefined;
 
+const showGallery = (await getGallery()).length > 0;
+const zh = section === 'gallery' && lang === 'zh-Hant';
 const nav = [
-  { href: '/travel/', label: 'Travel', key: 'travel' },
-  { href: '/writing/', label: 'Writing', key: 'writing' },
-  { href: '/projects/', label: 'Projects', key: 'projects' },
-  { href: '/about/', label: 'About', key: 'about' },
+  { href: '/travel/', label: zh ? '遊記' : 'Travel', key: 'travel' },
+  { href: '/writing/', label: zh ? '文章' : 'Writing', key: 'writing' },
+  ...(showGallery ? [{ href: galleryPath(zh ? 'zh' : 'en'), label: zh ? '藝廊' : 'Gallery', key: 'gallery' }] : []),
+  { href: '/projects/', label: zh ? '項目' : 'Projects', key: 'projects' },
+  { href: '/about/', label: zh ? '關於' : 'About', key: 'about' },
 ];
 ---
 
@@ -41,6 +45,7 @@ const nav = [
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical.href} />
+    <slot name="head" />
 
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -62,11 +67,11 @@ const nav = [
   </head>
 
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">{zh ? '跳至內容' : 'Skip to content'}</a>
 
     <header class="site-head wrap">
       <a class="wordmark" href="/">shaofeng.page</a>
-      <nav class="site-nav" aria-label="Sections">
+      <nav class="site-nav" aria-label={zh ? '網站導覽' : 'Sections'}>
         {
           nav.map((item) => (
             <a href={item.href} aria-current={section === item.key ? 'page' : undefined}>
@@ -80,7 +85,7 @@ const nav = [
     <slot />
 
     <footer class="site-foot wrap">
-      <p>© 2026 shaofeng.page · Views are my own.</p>
+      <p>© 2026 shaofeng.page{section !== 'gallery' && ' · Views are my own.'}</p>
       <p><a href="/rss.xml">RSS</a></p>
     </footer>
   </body>

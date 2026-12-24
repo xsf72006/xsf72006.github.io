@@ -43,6 +43,26 @@ npm run build && npm run preview
 | `travel` | `src/content/travel/*.md` | photo essays; body is raw HTML using the v1.6 essay classes |
 | `writing` | `src/content/writing/*.md` | articles in the serif reading register |
 | `projects` | `src/content/projects/*.yaml` | one file per project |
+| `gallery` | `src/content/gallery/*.yaml` | one file per artwork, with English and Traditional Chinese labels |
 
 Schemas live in `src/content.config.ts`. Anything with `draft: true` is left
-out of the build.
+out of the regular build.
+
+## Gallery
+
+Run `npm run gallery:preview` and open [the local gallery](http://127.0.0.1:4389/gallery/).
+This builds a separate `.gallery-preview/` with gallery drafts. Rebuild after edits.
+The regular build uses `dist/`. Continuous integration ignores the preview flag.
+
+To add a work, copy a similar entry and give it a short, unique filename such as
+`paper-moon.yaml`. Reserve `zh` for the Chinese index. Set the artist, year, order,
+both translations and any original-language title or text. Keep `draft: true` until publication is approved.
+The first visible work in ascending order appears on the homepage.
+
+Put the corresponding files in `src/artwork/paper-moon/`. Include an uncropped
+`thumb.webp` and `art.webp` with the same proportions. Set `size` to the width
+and height of `art.webp` in pixels. For other media, use `film` for video,
+`reader` for a self-contained `read.html`, or `plates` for an image sequence.
+List optional downloads under `editions`. Review HTML, artwork and file metadata
+before inclusion. Only referenced files for visible works enter the build.
+Keep private notes and drafts out of `public/`, which Astro copies unconditionally.

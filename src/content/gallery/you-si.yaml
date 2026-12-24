@@ -1,0 +1,28 @@
+draft: false
+order: 4
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: You Si
+  zh: 游絲
+original:
+  lang: zh-Hant
+  title: 游絲
+  note: &poem |-
+    繡到魚尾，她擱下了針。
+    再落一針，水便有了岸。
+en:
+  medium: Digital study
+  alt: A white goldfish turns on pale green silk. A fine thread trails from its tail and curls at the far right.
+  about: |-
+    When she reached the fish’s tail, she put down her needle.
+    One more stitch and the water would have a shore.
+  statement: I left the silk around the fish bare so it could pass for open water. The last thread swims on by itself.
+  process: For this digital study of Suzhou embroidery, I used AI to simulate the changing sheen of silk around each scale.
+zh:
+  medium: 數碼習作
+  alt: 一尾白金魚在淡青色的絹地上轉身。尾鰭牽出一根細絲，一直伸到畫面右邊，打了個小圈。
+  about: *poem
+  statement: 我把魚身旁的絹地留空，當作一片水，讓最後一根絲自己往前游。
+  process: 這幅數碼習作取材自蘇繡。我用人工智能模擬絲線的光澤，讓每片魚鱗隨着針腳的方向變換明暗。
+size: [1536, 1024]

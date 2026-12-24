@@ -5,22 +5,25 @@ import TravelList from '../components/TravelList.astro';
 import WritingList from '../components/WritingList.astro';
 import ProjectList from '../components/ProjectList.astro';
 import { getTravel, getWriting, getProjects } from '../lib/content';
+import { getGallery } from '../lib/gallery';
+import GalleryFeature from '../components/gallery/Feature.astro';
 
 const travel = await getTravel();
 const writing = await getWriting();
 const projects = await getProjects();
+const [featured] = await getGallery();
 
 const year = new Date().getFullYear();
 ---
 
 <BaseLayout
   title="shaofeng.page"
-  description="Travelogues, technical writing and small tools."
+  description={featured ? 'Travelogues, writing, an art gallery and small tools.' : 'Travelogues, technical writing and small tools.'}
 >
   <main id="main" class="page wrap">
     <div class="masthead">
       <h1 class="masthead-line">
-        Travel notes, small tools, and the occasional technical article.
+        {featured ? 'Travel notes, writing, art and small tools.' : 'Travel notes, small tools, and the occasional technical article.'}
       </h1>
       <p class="eyebrow">Hong Kong · {year}</p>
     </div>
@@ -49,6 +52,8 @@ const year = new Date().getFullYear();
         </section>
       )
     }
+
+    {featured && <GalleryFeature work={featured} />}
 
     {
       projects.length > 0 && (

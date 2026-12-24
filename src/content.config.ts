@@ -61,4 +61,33 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { travel, writing, projects };
+const pair = z.object({ en: z.string().min(1), zh: z.string().min(1) });
+const label = z.object({
+  medium: z.string(),
+  alt: z.string(),
+  about: z.string(),
+  statement: z.string(),
+  process: z.string(),
+});
+const file = z.string().regex(/^[a-z0-9][a-z0-9-]*\.(webp|mp4|pdf|svg|glb|usdz)$/);
+const edition = pair.extend({ file });
+const gallery = defineCollection({
+  loader: glob({ base: './src/content/gallery', pattern: '*.yaml' }),
+  schema: z.object({
+    draft: z.boolean().default(true),
+    order: z.number().int(),
+    year: z.number().int(),
+    artist: z.string().min(1),
+    title: pair,
+    original: z.object({ lang: z.string(), title: z.string(), note: z.string().optional() }).optional(),
+    en: label,
+    zh: label,
+    size: z.tuple([z.number().int().positive(), z.number().int().positive()]),
+    reader: pair.extend({ hint: pair }).optional(),
+    film: edition.extend({ poster: file.optional(), loop: z.boolean().default(false) }).optional(),
+    plates: z.array(edition.extend({ alt: pair })).default([]),
+    editions: z.array(edition).default([]),
+  }),
+});
+
+export const collections = { travel, writing, projects, gallery };

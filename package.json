@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "gallery:preview": "GALLERY_PREVIEW=1 astro build && GALLERY_PREVIEW=1 astro preview --host 127.0.0.1 --port 4389",
     "astro": "astro",
     "check": "astro check"
   },

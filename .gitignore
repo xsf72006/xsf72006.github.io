@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.gallery-preview/
 .astro/
 .DS_Store
 

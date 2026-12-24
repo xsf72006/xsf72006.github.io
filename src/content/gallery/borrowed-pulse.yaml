@@ -1,0 +1,30 @@
+draft: false
+order: 8
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: Borrowed Pulse
+  zh: 借來的心跳
+en:
+  medium: Digital sculpture
+  alt: A stag stretches its muzzle towards a turquoise stone. Its antlers curl back along the rim of a bronze-coloured cuff.
+  about: A stag inspired by Mongolia’s deer stones circles an open cuff. The bronze patina and turquoise belong to a digital model. The cuff has never been cast.
+  statement: I wanted to put the deer back on a moving body. Turn your wrist and the stag goes first. Its antlers take a little longer to follow.
+  process: I wrapped a flat drawing around an oval, leaving gaps between the antlers. Under hard light in Blender, their shadows draw a second set of curves.
+zh:
+  medium: 數碼雕塑
+  alt: 雄鹿的嘴快要碰到一顆綠松石，鹿角沿着青銅色手鐲的上緣往後捲。
+  about: 開口手鐲上的鹿，取材自蒙古鹿石上的刻紋。這隻手鐲是電腦模型，銅綠和綠松石的質感都由電腦模擬，未曾實際鑄造。
+  statement: 我想讓鹿回到人身上，跟着人動。手腕一轉，鹿已經跑到前面，鹿角還要過一會才跟上來。
+  process: 我把平面圖彎成橢圓形，保留鹿角枝椏之間的空隙。在 Blender 裏打上硬光，地上的影子又勾出一組曲線。
+size: [2160, 1512]
+film:
+  file: orbit.mp4
+  en: A complete turn · 8 seconds
+  zh: 環繞手鐲一周 · 8 秒
+  loop: true
+editions:
+  - { file: cuff.usdz, en: Download the USDZ model, zh: 下載 USDZ 模型 }
+  - { file: cuff.glb, en: Download the GLB model, zh: 下載 GLB 模型 }
+  - { file: drawing.svg, en: Unrolled drawing, zh: 平面展開圖 }
+  - { file: shadow.webp, en: Shadow study, zh: 光影習作 }

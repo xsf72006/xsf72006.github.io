@@ -1,0 +1,42 @@
+---
+import { type Work, galleryPath, mediaUrl } from '../../lib/gallery';
+import Title from './Title.astro';
+interface Props { work: Work }
+const { work } = Astro.props;
+const { id, data } = work;
+---
+<section class="strip">
+  <div class="strip-head">
+    <h2 class="strip-title">Gallery</h2>
+    <a class="eyebrow" href={galleryPath('en')}>All</a>
+  </div>
+  <a class="feature lead" href={galleryPath('en', id)}>
+    <img src={mediaUrl(id, 'thumb.webp')} width={data.size[0]} height={data.size[1]}
+      alt={data.en.alt} loading="lazy" />
+    <div>
+      <h3 class="lead-title"><Title work={work} lang="en" /></h3>
+      <p class="item-desc">{data.en.about}</p>
+      <p class="item-meta">{data.artist} · {data.year}</p>
+    </div>
+  </a>
+</section>
+
+<style>
+  .strip { padding: 0; }
+  .strip-head a, .feature { text-decoration: none; }
+  .feature {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: var(--space-8);
+  }
+  .feature :global(.other-title) {
+    font-size: var(--text-xl);
+    font-weight: var(--weight-light);
+    margin-inline-start: var(--space-3);
+  }
+  .feature img { width: 100%; }
+  @media (max-width: 760px) {
+    .feature { grid-template-columns: 1fr; gap: var(--space-4); }
+  }
+</style>

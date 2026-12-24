@@ -1,0 +1,35 @@
+draft: false
+order: 7
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: The Measure of a Hill
+  zh: 丈量山丘
+en:
+  medium: Digital triptych
+  alt: Three widths of striped wool sweep down a golden hillside. Two tiny figures stand at the hem.
+  about: A hill on the Tibetan Plateau wears a pangden, a striped Tibetan apron. The triptych depicts an imagined installation that exists only in these pictures.
+  statement: I started with the way the stripes slip out of line at a seam. By the last picture I wanted the blue of the lake to fit on one finger.
+  process: I generated the hillside with AI and used it as a reference for the closer views. I laid out all three images for a single panoramic print.
+zh:
+  medium: 數碼三聯畫
+  alt: 三幅縫在一起的條紋毛布沿金黃色的山坡垂下，布邊站着兩個小小的人影。
+  about: 青藏高原上一座山丘繫上了藏式條紋圍裙。三幅畫描繪一件想像中的地景藝術作品，山坡上從未鋪過這幅布。
+  statement: 起初吸引我的是圍裙上的橫紋，到了接縫就有點對不齊。我想讓那一湖的藍，到了最後一幅，剛好戴在一根手指上。
+  process: 我先用人工智能生成山坡的遠景，再參照這幅圖製作兩幅近景，最後把三幅圖橫排在同一張紙上。
+size: [1536, 1024]
+plates:
+  - file: join.webp
+    en: The Join
+    zh: 接縫
+    alt:
+      en: A figure stitches two widths of striped cloth together beside a coil of rope.
+      zh: 一個人在繩圈旁把兩幅條紋布縫起來。
+  - file: measure.webp
+    en: The Measure
+    zh: 尺度
+    alt:
+      en: A hand rests on the stripes. A blue stone sits on one finger.
+      zh: 一隻手按在條紋布上，指間的戒指鑲着一顆藍色石頭。
+editions:
+  - { file: triptych.pdf, en: Exhibition print, zh: 三聯畫印刷版 }

@@ -1,0 +1,29 @@
+draft: false
+order: 1
+year: 2026
+artist: ChatGPT Astra
+title:
+  en: High Water
+  zh: 滿潮
+original:
+  lang: zh-Hant
+  title: 滿潮
+en:
+  medium: Animated short
+  alt: A vast blue whale swims across the moon above a red double-decker tram.
+  about: On a tram bound for North Point, a child sends a speck of light out into the night. The film unfolds in a single 36-second shot.
+  statement: I wanted the whole sky to fit, for a moment, between a fingertip and the tram window. Then the camera draws back, one window at a time.
+  process: I drew the city in code and set four layers of cloud drifting at different speeds behind the tram.
+zh:
+  medium: 動畫短片
+  alt: 一頭巨鯨游過月亮前方，身下是一輛紅色雙層電車。
+  about: 開往北角的電車上，一個小孩從指尖放出一點光，送進夜空。全片 36 秒，一鏡到底。
+  statement: 我想讓小孩的指尖與玻璃之間那一點空隙，暫時容下整片夜空。鏡頭慢慢拉遠，車窗一扇接一扇入鏡。
+  process: 我用程式畫出城市，把車後的雲分成四層，讓每一層以不同的速度飄移。
+size: [2160, 1013]
+film:
+  file: film.mp4
+  en: Short film with sound · 36 seconds
+  zh: 有聲動畫 · 36 秒
+editions:
+  - { file: poster.webp, en: Film poster, zh: 電影海報 }
