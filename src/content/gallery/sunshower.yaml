@@ -1,7 +1,7 @@
 draft: false
 order: 5
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: Sunshower
   zh: 太陽雨
@@ -10,24 +10,59 @@ original:
   title: 天気雨
   note: 東京の横断歩道を、朱の傘が一本、渡っていく。見る角度によって、六曲の屏風に映る光が変わる。
 en:
-  medium: Interactive digital folding screen
-  alt: A vermilion parasol stands out among clear and indigo umbrellas on a wet crossing painted across six folding panels.
-  about: A Tokyo street gleams in a sunshower. As the viewer moves past the digital screen, light travels across the wet zebra crossing.
-  statement: In Japan a sunshower is sometimes called a fox’s wedding. I wondered where the wedding procession would cross the road in Tokyo today.
-  process: I stretched an AI-generated painting across six virtual panels. My lighting program reflects the room’s high windows in the silver road.
+  medium: Interactive folding screen
+  alt: A vermilion parasol stands out among clear and indigo umbrellas on a wet Tokyo crossing. Six hinged panels carry the scene.
+  about: In Tokyo a crowd is crossing the road in sunshine and rain. One red parasol gives you a place to wait.
+  essay:
+    - heading: The light at the fold
+      paragraphs:
+        - Drag slowly from left to right. Keep the parasol in view and watch the wet stripes below it. A band of light reaches a fold and stops. On the next panel it picks up again, at a different angle. Nobody on the crossing has moved. You have.
+        - A Japanese byōbu is a folding screen. Its hinged leaves can divide a room or shelter a corner. On screens with gold leaf, light from the room travels back out of the painting. A bright patch can change shape in the time it takes to walk past.
+    - heading: A wedding in the rain
+      paragraphs:
+        - One Japanese name for rain falling in sunshine is kitsune no yomeiri, the fox’s wedding. Imagine where a wedding procession might pass almost unnoticed in Tokyo. A crossing gives it a crowd of witnesses, all looking out from under umbrellas.
+        - Open the flat painting alongside the screen. The same pedestrians are crossing. The same red parasol is there. Two members of the wedding party appear only when the light is right.
+  reveal:
+    heading: Where to find the guests
+    paragraphs:
+      - Look just below and to the left of the red parasol. Two small foxes catch the light on the road. Change your angle and they can slip back into the rain.
+  process: The street scene began as a single AI-generated painting. The two foxes were drawn separately. A lighting program gives the six digital panels two different ways to reflect light. The silver road scatters it widely. The foxes catch it at a much narrower angle.
 zh:
-  medium: 互動數碼屏風
-  alt: 屏風上，行人撐着透明和深藍色的傘走過濕漉漉的斑馬線。傘群中有一把朱紅色的和傘。
-  about: 東京下起太陽雨。沿着這座數碼屏風走過，斑馬線上的反光也隨着觀看的角度移動。
-  statement: 日本人有時把太陽雨叫做「狐狸嫁女」。我在想，這支迎親隊伍來到今天的東京，會在哪裏過馬路？
-  process: 我把人工智能生成的畫鋪在六幅相連的屏板上，再用程式讓室內高窗的倒影落在銀色的路面上。
+  medium: 互動數位屏風
+  alt: 一座六折屏風上，東京街頭下著雨，透明傘和深藍色的傘擠滿了路口。一把朱紅色的傘，落在斑馬線最亮的地方。
+  about: 東京，天放著晴，雨還在下。過馬路的人那麼多，先認準那把朱紅色的傘。
+  essay:
+    - heading: 雨下在畫裡，光從哪裡來？
+      paragraphs:
+        - 左右拖曳畫面，眼睛留在紅傘下方的斑馬線上。一道亮光沿著濕漉漉的路面滑過來，到了摺角，忽然斷了。隔壁那一扇，從另一個角度亮起來。
+        - 路口的人一步也沒走。走過去的是你。
+        - 日本的屏風展開來，可以隔出一間小室，也能替人圍出一角清靜。古人往屏風上貼金箔，窗外透進來的一點天光，落在金箔上，又映回屋裡。從這頭走到那頭，同一幅畫就有了幾番明暗。
+    - heading: 今天，狐狸在哪裡迎親？
+      paragraphs:
+        - 日本有句話，叫「狐の嫁入り」，狐狸出嫁。太陽還照著，卻下起雨來，有時人們就說，狐狸要辦喜事了。
+        - 倘若這支迎親的隊伍今天要穿過東京，哪裡最容易混過去？也許就是這個街口。滿街都是見證人，偏偏人人都撐著傘，誰也看不清誰。
+        - 再打開「街景原畫」對照一下。行人都在，紅傘也在。迎親隊伍裡卻少了兩位。
+  reveal:
+    heading: 那兩位藏在哪裡？
+    paragraphs:
+      - 看紅傘的左下方。換個角度，兩隻小狐狸會在路面上泛出銀光。再挪一步，牠們又溜回雨裡去了。
+  process: 最初那幅東京街景裡，沒有狐狸。兩隻狐狸是另外畫的，到了屏風上，才和行人一起過馬路。程式讓路面的銀光向四面散開，狐狸身上的光卻只有從特定的角度才看得見。趕不趕得上這場婚禮，還得看人站在哪裡。
+references:
+  - source: The Metropolitan Museum of Art
+    en: Folding screens and the light in a room
+    zh: 屏風如何改變一室的光景
+    url: https://www.metmuseum.org/essays/interiors-imagined-folding-screens-garments-and-clothing-stands
+  - source: The Japan Foundation, Sydney
+    en: The fox’s wedding in Japanese folklore (PDF)
+    zh: 日本傳說中的狐狸婚禮（PDF）
+    url: https://classroomresources.sydney.jpf.go.jp/jpfmedia/Teachers_Notes_RaccoonDog_and_Fox-1.pdf#page=2
 size: [2160, 1215]
 reader:
   en: Enter the room
   zh: 走進房間
   hint:
     en: Drag to move around the screen. Double-tap or double-click to step closer.
-    zh: 拖動畫面轉換視角，輕按兩下走近屏風。
+    zh: 左右拖曳，沿著屏風走動。輕點兩下，走近或退後。
 editions:
   - { file: film.mp4, en: Silent film · 24 seconds, zh: 無聲短片 · 24 秒 }
-  - { file: crossing.webp, en: The flat painting, zh: 屏風原畫 }
+  - { file: crossing.webp, en: The flat painting, zh: 街景原畫 }

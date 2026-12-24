@@ -1,28 +1,72 @@
 draft: false
 order: 2
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: Serves Two
   zh: 二人份
 en:
   medium: Interactive fiction
-  alt: A slice slides out of a pineapple upside-down cake beside June’s recipe on the Monday card.
-  about: Six recipe cards tell a story over a week in June 1956. A stencil slips over each card, leaving a few words in view.
-  statement: I liked the idea of writing a letter that could sit in plain sight on a kitchen table. Even the number of cherries has to sound quite ordinary.
-  process: I generated the six food illustrations together using AI. I typeset each recipe around the same four openings for the screen and paper editions.
+  alt: Monday’s recipe card shows a pineapple upside-down cake with one slice cut away. A handwritten note sits below the recipe.
+  about: For six days in the summer of 1956, June and Ruth exchange recipes. On Monday a pineapple upside-down cake needs one cherry in the middle of each ring. It matters where the words go, too.
+  essay:
+    - heading: What a recipe can say
+      paragraphs:
+        - Read Monday’s card aloud before placing the stencil. “Give it a kiss of brown sugar.” A kiss is a perfectly good measure here. You already know how little sugar to use. Now cover the page and see who that kiss was meant for.
+        - These women have a language for asking for things. It includes how thin to cut the bread and which plate to use. By Wednesday, two drinking straws in a glass of pink lemonade can feel almost recklessly public.
+    - heading: A second way through a page
+      paragraphs:
+        - In a book called A Humument, the artist Tom Phillips painted over pages of a Victorian novel. Small islands of type survived. You could follow them through the picture and read another story.
+        - Here the paper lifts off. The same four windows have to find a different letter every day. On Friday, three open onto blank paper. Try lingering there before turning the card. June fills the card with instructions for apricot jam. Her answer takes one word.
+  reveal:
+    heading: After Saturday · The six messages
+    paragraphs:
+      - |-
+        June — Kiss me again by the back door.
+        Ruth — I want a whole Sunday with you.
+        June — Mother saw us by the back door.
+        Ruth — What did you tell her?
+        June — Everything.
+        Mother — Sunday. Both of you. Use the front door.
+      - Go back to the handwriting beside Monday’s cake. Mother had already chosen the good plate.
+  process: Every recipe had to work twice, once as kitchen instructions and once as a letter. The model composed both texts together and generated the six illustrations as a set. A program checked each printed word against the four windows, so the same stencil works on screen and on paper.
 zh:
   medium: 互動小說
-  alt: 星期一的食譜卡上，左邊的菠蘿反轉蛋糕切開了一角，右邊印着 June 的食譜。
-  about: 故事發生在 1956 年 6 月，從星期一到星期六，每天一張食譜卡。把鏤空的紙板蓋上去，每張卡便只露出幾個字。
-  statement: 我想寫一封可以大大方方攤在廚房桌上的信。讀起來就像平日教人做蛋糕，叮囑一句，每圈菠蘿中間放一粒車厘子。
-  process: 我用人工智能一次過生成六幅食物插畫，再按紙板上四個開口的位置逐張排版。網頁版和印刷版沿用同一套版面。
+  alt: 星期一的食譜卡上，一塊鳳梨倒扣蛋糕切了下來。卡片下方有 June 的簽名，旁邊另有一行手寫的小字。
+  about: 一九五六年六月，June 和 Ruth 來回傳了六天的食譜。星期一做鳳梨倒扣蛋糕。每圈鳳梨正中央，放一顆櫻桃。這張卡片上的字，也得放得一個不差。
+  essay:
+    - heading: 紅糖少許，一個吻那麼多
+      paragraphs:
+        - 先別急著蓋上紙板。星期一的食譜裡有一句「Give it a kiss of brown sugar」。紅糖該放多少？輕輕吻一下的分量。家常食譜裡常有這種說不準、偏偏一聽就懂的話。
+        - 現在把紙板蓋上去。糖不見了，吻留了下來。這回你知道，這個吻是給誰的了。
+        - 兩個人天天商量麵包切多薄，盤子用哪一個。有些話倒是說得格外小心。讀到星期三，看見那杯粉紅色的檸檬水旁邊寫著「這次放兩根吸管」，忽然覺得她們好大膽。
+    - heading: 一頁紙，兩種讀法
+      paragraphs:
+        - 英國藝術家湯姆・菲利普斯在《A Humument》裡，把一本維多利亞時代的小說逐頁塗繪，只留下零星的字。沿著這些字讀下去，另一個故事就從舊書裡浮了出來。
+        - 這六張食譜多了一個玩法。紙板可以拿起來，換一張卡再蓋上去。四個開口始終留在原處。到了星期五，有三個開口只剩一片空白。教人做杏桃果醬，June 寫了整整一張卡。回答 Ruth 的問題，她只用了一個英文單字。
+  reveal:
+    heading: 讀到星期六，再來看這六句話
+    paragraphs:
+      - |-
+        星期一，June　再到後門吻我一次。
+        星期二，Ruth　我想和你一起過一整個星期天。
+        星期三，June　媽媽在後門看見我們了。
+        星期四，Ruth　你跟她說了什麼？
+        星期五，June　全部。
+        星期六，媽媽　星期天。你們兩個都來。走正門。
+      - 再翻回星期一。蛋糕旁邊，媽媽早就留了一句話。「用那個好盤子。」
+  process: 每張卡都得同時寫成一份食譜和一封信。寫到哪裡該換行，得看紙板上的四個開口留在什麼位置。六幅食物插畫一次生成，排版後再由程式逐字核對。把紙板印出來，沿線剪開，讀到的信就和螢幕上的一樣。
+references:
+  - source: University of Iowa Libraries
+    en: Tom Phillips and the art of erasure
+    zh: 湯姆・菲利普斯的塗繪與留字
+    url: https://www.lib.uiowa.edu/gallery/exhibit-media/encoded-meaning-in-the-page/
 size: [1224, 830]
 reader:
   en: Read the cards
   zh: 翻閱食譜卡
   hint:
-    en: Choose a day, then place the stencil over the recipe.
-    zh: 選一天，再按「Place stencil」，把紙板蓋在食譜上。
+    en: Start on Monday. Choose “Place stencil”, then “Next card” to turn the page.
+    zh: 從星期一讀起。按「Place stencil」蓋上紙板，再按「Next card」翻到下一天。
 editions:
-  - { file: recipes.pdf, en: Cards and stencil, zh: 食譜卡及鏤空紙板 }
+  - { file: recipes.pdf, en: Cards and stencil, zh: 食譜卡與鏤空紙板 }

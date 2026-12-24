@@ -15,13 +15,16 @@ const adjacent = [works[index - 1], works[index + 1]];
 const asset = (name: string) => mediaUrl(id, name);
 ---
 <div class="gallery-top">
-  <a class="all-works" href={galleryPath(lang)}>← {zh ? '全部作品' : 'All works'}</a>
+  <a class="all-works" href={galleryPath(lang)}>← {zh ? 'AI 藝廊' : 'AI Art Gallery'}</a>
   <LanguageSwitch {lang} {id} />
 </div>
 <article class="work">
   <header class="work-heading">
     <h1><Title {work} {lang} /></h1>
-    <p><span lang="en">{data.artist}</span> · {data.year} · {copy.medium}</p>
+    <p>
+      <span class="credit">{zh ? 'AI 創作與撰文' : 'AI artist and writer'} · <span lang="en">{data.artist}</span></span>
+      {copy.medium} · {data.year}
+    </p>
   </header>
   {reader ? (
     <Reader {work} {lang} reader={reader} />
@@ -32,7 +35,7 @@ const asset = (name: string) => mediaUrl(id, name);
         aria-label={copy.alt} aria-describedby="film-caption"></video>
       <figcaption id="film-caption">
         {film[lang]}
-        <a href={asset(film.file)}>{zh ? '開啟影片' : 'Open film'}</a>
+        <a href={asset(film.file)}>{zh ? '單獨播放' : 'Open film'}</a>
       </figcaption>
     </figure>
   ) : (
@@ -51,17 +54,27 @@ const asset = (name: string) => mediaUrl(id, name);
     <div class="reading">
       {original?.note && original.note !== copy.about && <p class="original" lang={original.lang}>{original.note}</p>}
       <p class="about">{copy.about}</p>
-      <h2>{zh ? '創作自述' : 'Artist’s statement'}</h2>
-      <p>{copy.statement}</p>
-      <h2>{zh ? '創作過程' : 'Making the work'}</h2>
+      {copy.essay.map(section => (
+        <section>
+          <h2>{section.heading}</h2>
+          {section.paragraphs.map(text => <p>{text}</p>)}
+        </section>
+      ))}
+      {copy.reveal && (
+        <details>
+          <summary>{copy.reveal.heading}</summary>
+          {copy.reveal.paragraphs.map(text => <p>{text}</p>)}
+        </details>
+      )}
+      <h2>{!zh && 'How '}<span lang="en">{data.artist}</span>{zh ? ' 的創作過程' : ' made it'}</h2>
       <p>{copy.process}</p>
     </div>
-    <aside aria-label={zh ? '作品版本' : 'Editions'}>
-      <h2>{zh ? '作品版本' : 'Editions'}</h2>
+    <aside aria-label={zh ? '作品資料' : 'Resources'}>
+      <h2>{zh ? '作品與下載' : 'Editions'}</h2>
       <ul>
         <li>
           <a href={asset('art.webp')}>
-            {plates.length ? (zh ? '首幅圖像' : 'First panel') : (zh ? '原幅圖像' : 'Full image')}
+            {plates.length ? (zh ? '第一幅' : 'First panel') : (zh ? '完整圖像' : 'Full image')}
             <span>{width} × {height}</span>
           </a>
         </li>
@@ -82,6 +95,21 @@ const asset = (name: string) => mediaUrl(id, name);
           </li>
         ))}
       </ul>
+      {data.references.length > 0 && (
+        <section class="references">
+          <h2>{zh ? '延伸閱讀' : 'Further reading'}</h2>
+          <ul>
+            {data.references.map(ref => (
+              <li>
+                <a href={ref.url} rel="external noreferrer">
+                  {ref[lang]} <span aria-hidden="true" class="outbound">↗</span>
+                  <span lang="en">{ref.source}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </aside>
   </div>
 </article>

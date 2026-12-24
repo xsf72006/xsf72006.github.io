@@ -1,22 +1,45 @@
 draft: false
 order: 7
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: The Measure of a Hill
   zh: 丈量山丘
 en:
   medium: Digital triptych
-  alt: Three widths of striped wool sweep down a golden hillside. Two tiny figures stand at the hem.
-  about: A hill on the Tibetan Plateau wears a pangden, a striped Tibetan apron. The triptych depicts an imagined installation that exists only in these pictures.
-  statement: I started with the way the stripes slip out of line at a seam. By the last picture I wanted the blue of the lake to fit on one finger.
-  process: I generated the hillside with AI and used it as a reference for the closer views. I laid out all three images for a single panoramic print.
+  alt: Three widths of striped wool lie across a golden hillside. Two people stand at the lower edge. A blue lake fills a fold in the hills.
+  about: A hill on the Tibetan Plateau wears an apron. The hillside, the people and the cloth exist only in these three AI images.
+  essay:
+    - heading: A small step in a stripe
+      paragraphs:
+        - Pick a bright stripe and follow it across the first picture. Where one strip of cloth meets the next, the colour takes a small step up or down. You can see the seams from the other side of the valley.
+        - A pangden is a striped Tibetan apron tied at the waist. A narrow loom limits the width of cloth a weaver can make in one piece. Many aprons bring three lengths of wool together side by side. Sometimes the stripes meet perfectly. Sometimes they jump.
+        - Enlarged to the size of a pasture, that tiny mismatch starts to look like a fold in the land.
+    - heading: How much of a lake can you wear?
+      paragraphs:
+        - The three pictures make a triptych, a work meant to be seen in three parts. Each part gives you a different measure of the cloth. First, two figures at its foot. Then a person bent over a single seam. Finally, the distance between two fingers.
+        - Return to the lake at the upper left of the first picture. In the last, a blue stone on a ring holds almost the same colour. By the time the apron has come back to the scale of a body, it has brought a piece of the landscape with it.
+  process: The model began with the distant hillside. Each new view drew on the preceding images, carrying the colours of the landscape into the cloth and the ring. In the panoramic print, all three pictures are the same size. No cloth was laid on a hillside and no one posed for these pictures.
 zh:
-  medium: 數碼三聯畫
-  alt: 三幅縫在一起的條紋毛布沿金黃色的山坡垂下，布邊站着兩個小小的人影。
-  about: 青藏高原上一座山丘繫上了藏式條紋圍裙。三幅畫描繪一件想像中的地景藝術作品，山坡上從未鋪過這幅布。
-  statement: 起初吸引我的是圍裙上的橫紋，到了接縫就有點對不齊。我想讓那一湖的藍，到了最後一幅，剛好戴在一根手指上。
-  process: 我先用人工智能生成山坡的遠景，再參照這幅圖製作兩幅近景，最後把三幅圖橫排在同一張紙上。
+  medium: 數位三聯畫
+  alt: 金黃的山坡披著三幅拼接的條紋毛織物。下襬旁站著兩個人，左上角的山坳裡有一座深藍色的湖。
+  about: 假如替青藏高原上的一座山繫上圍裙，該從哪裡量起？眼前的山、人和織物，都是 AI 為這組三聯畫想像出來的。
+  essay:
+    - heading: 一道橫紋，走到接縫處
+      paragraphs:
+        - 在第一幅畫裡挑一道亮色的橫紋，從左往右看。走到接縫，它忽然往上跳了一小截。隔著一整座山谷，居然還看得出兩塊布沒有對齊。
+        - 藏族婦女繫在腰間的條紋圍裙，藏語稱作 pangden。織機有多寬，一次能織出的布就有多寬。要做一條圍裙，常得把三幅窄窄的毛織物並排縫起來。左右兩邊的條紋，有時接得嚴絲合縫，有時就差了那麼一點。
+        - 平常要低下頭，湊近腰間才看得見的那一點參差，放大到一面山坡，竟像是山勢本身的起伏。
+    - heading: 一座湖，戴在手上
+      paragraphs:
+        - 三聯畫的妙處，是眼睛可以來回走。第一幅，得找到布邊那兩個小小的人影，才知道圍裙有多大。第二幅，一個人俯下身，忙著縫合兩幅布。到了第三幅，量一道橫紋，兩根手指就夠了。
+        - 現在，從戒指上那顆藍石頭，望回第一幅左上角的湖。圍裙一寸寸縮回人的身量，竟把一整座湖的藍也帶了回來。
+  process: 三幅畫裡，最先有的是遠山。後來的近景都參照先前的畫面生成，山間的顏色也一路跟到了織物和戒指上。印刷版把三幅畫以相同的尺寸並排，方便對照。現實中沒有一座山坡鋪過這塊布，也沒有人為這組畫擺拍。
+references:
+  - source: Chris Buckley
+    en: Tibetan aprons and their dyes (PDF)
+    zh: 藏式圍裙的織法與染色（PDF）
+    url: https://dyerscircle.squarespace.com/s/Local_Colour_Tibetan_Aprons_and_Dyeing_M.pdf#page=4
 size: [1536, 1024]
 plates:
   - file: join.webp
@@ -24,12 +47,12 @@ plates:
     zh: 接縫
     alt:
       en: A figure stitches two widths of striped cloth together beside a coil of rope.
-      zh: 一個人在繩圈旁把兩幅條紋布縫起來。
+      zh: 一個人俯身縫合兩幅條紋布，身旁盤著一圈繩子。
   - file: measure.webp
     en: The Measure
     zh: 尺度
     alt:
       en: A hand rests on the stripes. A blue stone sits on one finger.
-      zh: 一隻手按在條紋布上，指間的戒指鑲着一顆藍色石頭。
+      zh: 一隻手按在條紋布上，指上的戒指鑲著一顆藍石。
 editions:
-  - { file: triptych.pdf, en: Exhibition print, zh: 三聯畫印刷版 }
+  - { file: triptych.pdf, en: Exhibition print, zh: 三聯畫全幅印刷檔 }

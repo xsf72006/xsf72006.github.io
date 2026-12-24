@@ -5,7 +5,6 @@ import Title from './Title.astro';
 
 interface Props { works: Work[]; lang: Language }
 const { works, lang } = Astro.props;
-const multipleArtists = new Set(works.map(work => work.data.artist)).size > 1;
 
 // Group adjacent prints by combined aspect ratio, keeping each image uncropped.
 const rows: Work[][] = [];
@@ -19,7 +18,7 @@ for (const work of works) {
 }
 ---
 <header class="gallery-top">
-  <h1>{lang === 'en' ? 'Gallery' : '藝廊'}</h1>
+  <h1>{lang === 'en' ? 'AI Art Gallery' : 'AI 藝廊'}</h1>
   <LanguageSwitch {lang} />
 </header>
 {rows.map((row, i) => (
@@ -33,7 +32,7 @@ for (const work of works) {
           <img width={width} height={height} src={mediaUrl(id, 'thumb.webp')}
             alt={data[lang].alt} loading={i ? 'lazy' : 'eager'} />
           <h2><Title {work} {lang} /></h2>
-          <p>{multipleArtists && <span>{data.artist} · </span>}{data[lang].medium} · {data.year}</p>
+          <p><span class="credit" lang="en">{data.artist}</span>{data[lang].medium} · {data.year}</p>
         </a>
       );
     })}

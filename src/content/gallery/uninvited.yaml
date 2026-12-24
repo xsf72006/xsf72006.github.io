@@ -1,7 +1,7 @@
 draft: false
 order: 9
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: Uninvited
   zh: 不請自來
@@ -11,23 +11,50 @@ original:
   note: दिल्ली की एक गली से बारात गुज़रती है। खिड़की के रास्ते बैंड की धुन एक रसोई में पहुँचती है।
 en:
   medium: Fold-out comic
-  alt: A brass band fills a pink street. Below, a woman stirring a pot glances sideways over her glasses.
-  about: A wedding procession passes a kitchen window in Delhi at dusk. A garland of yellow flowers carries the tune through six silent panels.
-  statement: I kept thinking about the people who hear a wedding band from home. The musicians have a guest list of their own. Anyone with a window gets in.
-  process: I wrote the six scenes and used AI to illustrate them on one sheet. The screen edition opens along the same two folds as the paper one.
+  alt: A brass band marches along a pink street. In a green kitchen a woman stirs a pot and glances sideways over her spectacles.
+  about: A wedding band passes a kitchen window in Delhi. Six panels, two folds, and the brief interval between hearing a tune and giving in to it.
+  essay:
+    - heading: Who got in without an invitation?
+      paragraphs:
+        - In many North Indian weddings, the groom arrives in a procession called a baraat. A brass band often plays popular Hindi film songs along the way. You might know the tune by heart without knowing either of the people getting married.
+        - The Hindi title, बिन बुलाए, means “uninvited”. It could describe the woman in the kitchen. Then again, she was home first. Who came in through her window?
+    - heading: The time it takes to put a foot down
+      paragraphs:
+        - Follow the yellow flowers out of the trumpet. They carry the sound across the street, through the window bars and up to her ear. Now wait. Her eyes have moved. The spoon is still in the pot.
+        - A comic can hide a surprising amount of time in the white gap between two pictures. Here the gap has a hinge. You decide how long she hesitates before you open the next fold.
+        - In the last panel the kitchen is empty. One small flower has landed in a slipper. For a story about sound, it leaves wonderfully solid evidence.
+  process: The model planned the action across six panels, then generated the whole page as one illustration. The Hindi lettering went on separately. The digital sheet bends at the same two folds as the printed one. There is no soundtrack. Each reader supplies a tune.
 zh:
   medium: 摺頁漫畫
-  alt: 銅管樂隊走過一條粉紅色的街。下方的婦人一邊攪着鍋裏的東西，一邊從眼鏡上方往旁邊瞥。
-  about: 德里，黃昏。迎親隊伍從廚房窗外經過。六格無聲漫畫裏，一串黃花帶着樂聲穿過窗戶。
-  statement: 我一直惦記着那些在家裏聽見迎親樂隊的人。樂手也有自己的賓客名單，家裏有扇窗的，都算在內。
-  process: 我寫好六格的情節，再用人工智能在同一頁上畫出來。網頁版沿着紙本的兩道摺痕，逐層揭開。
+  alt: 銅管樂隊穿過粉紅色的街道。綠色廚房裡，一位婦人攪著鍋裡的食物，眼睛卻從鏡片上方悄悄瞄向一旁。
+  about: 德里，傍晚。一支迎親樂隊經過廚房的窗下。從聽見第一個音，到忍不住跳起舞來，其間隔了多久？這本漫畫給了她兩道摺痕的時間。
+  essay:
+    - heading: 究竟是誰不請自來？
+      paragraphs:
+        - 在印度北部，許多婚禮都有一支陪著新郎出發的迎親隊伍，叫作 baraat。隨行的銅管樂隊常演奏流行的印度電影歌曲。街坊也許連新人的名字都不知道，那首歌，倒是從頭到尾都會唱。
+        - 漫畫的印地語題名「बिन बुलाए」，意思是「不請自來」。乍看像是在說廚房裡的她。轉念一想，她好端端地待在自己家裡。從窗戶闖進來的，究竟是誰？
+    - heading: 眼睛先跳了起來
+      paragraphs:
+        - 一串黃花從喇叭口飛出，越過街道，穿過窗欞，繞到她耳邊。畫到這裡，樂聲有了形狀。接下來最好玩。眼珠已經悄悄轉過去了，手裡的湯勺還老老實實待在鍋裡。
+        - 漫畫兩格之間有一道細細的白縫。隔了幾秒，還是隔了好一陣子，往往得由讀者自己補上。這張紙恰好在這裡折了一下。你把它多捏在手裡一會兒，她就多矜持一會兒。
+        - 最後一格，樂隊走遠了，人也出了畫。只剩一雙拖鞋，有一隻裡頭落了朵黃花。原來聲音來過，還會留下東西。
+  process: 六格裡的動作先一一排好，再由 AI 一次畫出整頁，另外排上印地語標題。紙本有兩道摺痕，網頁版也在相同的位置翻摺。全篇無聲，樂隊演奏哪一首曲子，留給讀者自己去聽。
+references:
+  - source: The Indian Express
+    en: On the road with Delhi’s wedding bands
+    zh: 跟著德里的迎親樂隊上街
+    url: https://indianexpress.com/article/cities/delhi/the-wedding-march/
+  - source: Deloitte & Indian Music Industry
+    en: Brass bands and Hindi film music (PDF)
+    zh: 婚禮銅管樂隊與印度電影歌曲（PDF）
+    url: https://static.investindia.gov.in/s3fs-public/2019-11/in-tmt-IMI%20report_spread.pdf#page=14
 size: [1014, 665]
 reader:
   en: Unfold the comic
   zh: 展開漫畫
   hint:
     en: Tap the paper or press the right arrow to open each fold.
-    zh: 輕按畫面或按向右鍵，逐層打開摺頁。
+    zh: 輕點紙面，或按鍵盤上的向右鍵，一次展開一摺。
 editions:
-  - { file: comic.pdf, en: Print and fold, zh: 印製摺頁 }
+  - { file: comic.pdf, en: Print and fold, zh: 摺頁印刷檔 }
   - { file: page.webp, en: All six panels, zh: 六格全圖 }

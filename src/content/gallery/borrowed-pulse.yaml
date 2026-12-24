@@ -1,27 +1,52 @@
 draft: false
 order: 8
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: Borrowed Pulse
   zh: 借來的心跳
 en:
   medium: Digital sculpture
-  alt: A stag stretches its muzzle towards a turquoise stone. Its antlers curl back along the rim of a bronze-coloured cuff.
-  about: A stag inspired by Mongolia’s deer stones circles an open cuff. The bronze patina and turquoise belong to a digital model. The cuff has never been cast.
-  statement: I wanted to put the deer back on a moving body. Turn your wrist and the stag goes first. Its antlers take a little longer to follow.
-  process: I wrapped a flat drawing around an oval, leaving gaps between the antlers. Under hard light in Blender, their shadows draw a second set of curves.
+  alt: A stag with a blue eye stretches its muzzle towards a larger turquoise stone. Its antlers curl around a bronze-coloured cuff.
+  about: There are two points of blue on this bracelet. One is the stag’s eye. The other stays just ahead of its nose, however far the animal runs.
+  essay:
+    - heading: A deer that can go round a corner
+      paragraphs:
+        - Watch the cuff make a complete turn. First the stag’s muzzle disappears around the bend. Then the eye goes. The antlers keep coming, long after the head is gone. A flat drawing has acquired a sense of time.
+        - The shape comes from the deer stones of Mongolia. On these tall Bronze Age monuments, carvers gave some deer heads as slender as birds’ beaks. Great antlers stream back in waves. The body can seem airborne even when the stone stands perfectly still.
+    - heading: Whose pulse?
+      paragraphs:
+        - Some of the stones also carry carvings of belts, earrings and tools. Archaeologist William Fitzhugh has proposed that the deer might echo tattoos once worn on human skin. The idea remains a hypothesis. It offers a lovely route back from a standing stone to a wrist.
+        - Imagine reaching across a table for a glass. For a moment the stag would move with your hand. Even at rest, just under the animal, something would still be beating.
+  process: The stag began as curves on a flat drawing. A program wrapped the drawing around an oval, leaving the spaces between the antlers open. In the shadow study, light simulated in Blender passes through those openings and draws another pair of antlers on the ground. The cuff has never been cast.
 zh:
-  medium: 數碼雕塑
-  alt: 雄鹿的嘴快要碰到一顆綠松石，鹿角沿着青銅色手鐲的上緣往後捲。
-  about: 開口手鐲上的鹿，取材自蒙古鹿石上的刻紋。這隻手鐲是電腦模型，銅綠和綠松石的質感都由電腦模擬，未曾實際鑄造。
-  statement: 我想讓鹿回到人身上，跟着人動。手腕一轉，鹿已經跑到前面，鹿角還要過一會才跟上來。
-  process: 我把平面圖彎成橢圓形，保留鹿角枝椏之間的空隙。在 Blender 裏打上硬光，地上的影子又勾出一組曲線。
+  medium: 數位雕塑
+  alt: 雄鹿的眼睛是一點藍，鼻尖前方還有一顆更大的綠松石。鹿角向後舒展，沿著青銅色的手鐲捲成波浪。
+  about: 手鐲上有兩點藍。一點是鹿的眼睛，另一點就在鼻尖前面。鹿跑了這麼久，還差那麼一點。
+  essay:
+    - heading: 鹿已經過去了，角還沒走完
+      paragraphs:
+        - 等手鐲轉一圈。先是鼻尖繞到背面，接著，那隻藍眼睛也看不見了。過了好一會兒，鹿角還在眼前，一道彎接著一道彎。原來把一張畫彎起來，就能讓它有了時間。
+        - 這頭鹿的遠親，刻在蒙古草原上青銅時代的石碑上。這些石碑因為刻有鹿紋，得名「鹿石」。有些鹿的嘴細長如鳥喙，角卻長得出奇，像迎風掀起的一排波浪。石頭穩穩立在地上，鹿看來卻是飛著的。
+    - heading: 借的是誰的心跳？
+      paragraphs:
+        - 有些鹿石上還刻著耳環、腰帶和隨身的工具。考古學家威廉・菲茨休提出過一個猜想。石上的鹿紋，會不會曾經是人身上的刺青？
+        - 這個猜想尚無定論，卻替這件作品指了一條回到人身上的路。想像你伸手去拿桌上的水杯，鹿就順勢向前一躍。手停下來，鹿也停了。只有牠腹下的手腕，還在一下一下地跳。
+  process: 這頭鹿起初是平面圖上的幾道曲線。程式沿著橢圓把整幅圖彎成一隻開口手鐲，鹿角之間留下了空隙。「光影習作」裡，Blender 模擬的日光穿過鏤空，在地上又畫出一對鹿角。這隻手鐲只存在於數位模型裡，從未鑄造成形。
+references:
+  - source: UNESCO
+    en: Mongolia’s Bronze Age deer stones
+    zh: 蒙古的青銅時代鹿石
+    url: https://whc.unesco.org/en/list/1621/
+  - source: Smithsonian National Museum of Natural History
+    en: William Fitzhugh on deer stones and tattoos
+    zh: 鹿石與刺青的關聯從何而來？
+    url: https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2023/03/09/meet-the-smithsonian-scientist-studying-the-mysterious-mongolian-deer-stones/
 size: [2160, 1512]
 film:
   file: orbit.mp4
   en: A complete turn · 8 seconds
-  zh: 環繞手鐲一周 · 8 秒
+  zh: 環繞手鐲一圈 · 8 秒
   loop: true
 editions:
   - { file: cuff.usdz, en: Download the USDZ model, zh: 下載 USDZ 模型 }

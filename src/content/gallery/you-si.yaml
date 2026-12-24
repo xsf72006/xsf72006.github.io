@@ -1,7 +1,7 @@
 draft: false
 order: 4
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: You Si
   zh: 游絲
@@ -12,17 +12,44 @@ original:
     繡到魚尾，她擱下了針。
     再落一針，水便有了岸。
 en:
-  medium: Digital study
-  alt: A white goldfish turns on pale green silk. A fine thread trails from its tail and curls at the far right.
+  medium: Digital study of silk embroidery
+  alt: A white goldfish turns on pale green silk. Its translucent tail narrows to a single loose thread that curls at the far right.
   about: |-
     When she reached the fish’s tail, she put down her needle.
     One more stitch and the water would have a shore.
-  statement: I left the silk around the fish bare so it could pass for open water. The last thread swims on by itself.
-  process: For this digital study of Suzhou embroidery, I used AI to simulate the changing sheen of silk around each scale.
+  essay:
+    - heading: Where does the tail end?
+      paragraphs:
+        - Start at the little loop on the right. It casts a faint shadow. Follow the white thread back towards the fish and try to catch the instant it becomes a fin. Somewhere along the way the thread slips under water, though you never see it break the surface.
+        - Read the Chinese title one character at a time. 游 means to swim. 絲 is a filament of silk. Either the fish or the thread could be doing the swimming.
+    - heading: What the needle leaves alone
+      paragraphs:
+        - In Suzhou, embroiderers split dyed silk into strands fine enough to suggest a hair or the edge of a petal. The direction of each stitch matters. A row of threads laid one way catches light differently from the row beside it. Look at the small crescents on the fish’s back.
+        - Now cover the fish with your hand. The water drains away and the weave of the cloth comes forward. This is one way to understand liubai, the practice of leaving space open in a composition. Here a few stitches can give an entire stretch of untouched silk the depth of a pond.
+  process: The poem and the image share a loose end. The last line imagines a stitch the embroiderer never makes. In the AI-generated image, a sliver of shadow lifts the thread off the cloth. Even the faint weave beneath it is part of the digital image. No silk was stitched.
 zh:
-  medium: 數碼習作
-  alt: 一尾白金魚在淡青色的絹地上轉身。尾鰭牽出一根細絲，一直伸到畫面右邊，打了個小圈。
+  medium: 數位刺繡習作
+  alt: 一尾白金魚在淡青色的絹面上轉身。魚尾薄得透光，末梢牽出一根白絲，在畫面右側鬆鬆地繞了個圈。
   about: *poem
-  statement: 我把魚身旁的絹地留空，當作一片水，讓最後一根絲自己往前游。
-  process: 這幅數碼習作取材自蘇繡。我用人工智能模擬絲線的光澤，讓每片魚鱗隨着針腳的方向變換明暗。
+  essay:
+    - heading: 魚尾到哪裡為止？
+      paragraphs:
+        - 從右上角那個小圈看起，絲線底下有一點影子。再細也看得出，這根線是擱在絹面上的。順著它往左走，走著走著，線已經入了水，成了魚尾。
+        - 奇怪的是，一路看過來，竟找不到它入水的地方。
+        - 「游絲」兩個字拆開來讀，倒像一句沒說完的話。究竟是魚在游，還是絲在游？
+    - heading: 哪一針繡出了水？
+      paragraphs:
+        - 蘇繡有一道細活，叫做劈絲。把一根絲線分得更細，細到能分出花瓣邊緣的一層薄光。絲有光澤，針腳換個方向，亮處也就跟著換了。看看魚背上那幾排小小的月牙，一片鱗，彷彿只佔了一針的光。
+        - 試著用手遮住魚。水退了，絹地的經緯一絲一絲顯出來。手一放開，水又漫了回去。
+        - 畫裡說的「留白」，在這裡摸得到。繡娘一針也沒碰過的地方，偏偏是整幅畫裡水最深的地方。
+  process: 詩和畫都停在最後一針。詩裡，那一針懸在「再落」兩個字上。畫裡，線頭微微翹起，底下露出一痕淡淡的影子。從那道影子到絹地細密的經緯，都是 AI 生成的細節。這幅繡品只存在於畫裡。
+references:
+  - source: Smithsonian Folklife Festival
+    en: Silk threads in Suzhou embroidery
+    zh: 蘇州刺繡與劈絲
+    url: https://festival.si.edu/2014/china/from-the-land/suzhou-embroidery/smithsonian
+  - source: Embroiderers’ Guild of America
+    en: Looking closely at Suzhou stitches
+    zh: 細看蘇繡的針法
+    url: https://egausa.org/embroidery-technique-from-around-the-world-suzhou/
 size: [1536, 1024]

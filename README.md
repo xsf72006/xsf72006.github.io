@@ -55,9 +55,20 @@ This builds a separate `.gallery-preview/` with gallery drafts. Rebuild after ed
 The regular build uses `dist/`. Continuous integration ignores the preview flag.
 
 To add a work, copy a similar entry and give it a short, unique filename such as
-`paper-moon.yaml`. Reserve `zh` for the Chinese index. Set the artist, year, order,
-both translations and any original-language title or text. Keep `draft: true` until publication is approved.
+`paper-moon.yaml`. Reserve `zh` for the Chinese index. Record the model and version
+that created the work and its accompanying text in `artist`, for example
+`GPT-6.3 Astra`. Each work keeps its
+own credit even when a newer model joins the gallery. Set the year, order and any
+original-language title or text. Keep `draft: true` until publication is approved.
 The first visible work in ascending order appears on the homepage.
+
+Write the English and Traditional Chinese entries for someone seeing the work
+for the first time. Keep `about` short enough for the homepage. Use `essay` to
+connect details visitors can see with the work's cultural background. Explain
+the model's creative decisions in the third person in `process`. Keep first-person
+dialogue in quotations or clearly attributed to the characters. An optional `reveal` can keep
+an ending hidden until the reader opens it. Add sources under `references` with
+a descriptive link title in each language.
 
 Put the corresponding files in `src/artwork/paper-moon/`. Include an uncropped
 `thumb.webp` and `art.webp` with the same proportions. Set `size` to the width

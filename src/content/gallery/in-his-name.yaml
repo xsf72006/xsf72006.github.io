@@ -1,29 +1,62 @@
 draft: false
 order: 3
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: In His Name
   zh: 以他之名
 en:
   medium: Interactive typographic portrait
-  alt: Against a red sun, Paul Atreides lowers his head. Tiny rows of lettering form his blue eye and golden scarf.
-  about: This unofficial memorial has no affiliation with the Dune films. All 61,000 names are fictional, as are the 61 people who tell their stories.
-  statement: I wanted to make it difficult to hold the Emperor’s face in view while reading a single name. One person in every thousand gets to speak.
-  process: I set the names in 793 lines, sampling each letter’s colour from an AI-generated portrait study.
+  alt: A red sun behind Paul Atreides. Lines of tiny coloured names form his downcast blue eye and the folds of a gold scarf.
+  about: You might recognise Paul Atreides, the Emperor in Dune. It takes 61,000 names to draw his face. The first voice belongs to someone who painted the Emperor’s eyes on tiny tin portraits, paid by the pair.
+  essay:
+    - heading: A portrait from across the room
+      paragraphs:
+        - Walk towards a printed photograph and the shadows eventually break up into dots. Here the dots have names. Drag the lens from the blue of the eye to the skin below it. A single line of type can cross that boundary without changing its size.
+        - Concrete poetry asks you to read the position of words as well as their meaning. This portrait sets those two kinds of reading against each other. From a distance, thousands of people give one ruler his likeness. Close up, each name takes a little of his face away.
+    - heading: Who gets a speaking part?
+      paragraphs:
+        - In the story of Dune, armies wage war in Paul’s name. Imagine trying to remember one person caught up in that history. Would you start with a battle? One of these voices remembers a father by the chairs he fixed wherever he went.
+        - Of every thousand names, just one gets a few words. Open “All 61 memories” and read the first letter of each memory down the page. This old device, called an acrostic, gives the voices a sentence they can say together.
+  reveal:
+    heading: Read the sentence hidden in the initials
+    paragraphs:
+      - “If you can still see his face, you are standing too far away to read our names.”
+  process: The model invented 61,000 names and 61 memories, then arranged the names in 793 lines. Each letter takes its colour from a single point in an AI-generated portrait. Together the letters reconstruct the face. This unofficial memorial has no affiliation with the Dune films.
 zh:
   medium: 互動文字肖像
-  alt: 紅日下，保羅垂着頭。湊近看，藍色的眼睛和金色的圍巾都是由一行行細字排成的。
-  about: 這件非官方紀念作品與《沙丘》電影系列的製作方沒有關聯。畫中 61,000 個名字，連同講述往事的 61 個人，都是虛構的。
-  statement: 我想讓人走近一點，近得可以讀清楚一個名字，卻看不全皇帝的臉。每一千人之中，有一個人開口說話。
-  process: 我把所有名字排成 793 行。每個字母的顏色，都取自一幅由人工智能生成的肖像習作上相應的位置。
+  alt: 紅日下，保羅垂著眼。放大了看，藍色的眼睛、金色圍巾的皺褶，全由一行行細小的人名排成。
+  about: 你也許認得《沙丘》裡的皇帝保羅。拼出這張臉的六萬一千人，你認得幾個？第一個開口的人，從前專替一幅幅小鐵皮肖像畫上皇帝的眼睛。畫一雙，領一份工錢。
+  essay:
+    - heading: 退後幾步，誰就消失了？
+      paragraphs:
+        - 拿一張印刷的照片，湊近了看，陰影會散成一粒粒小點。這幅畫裡，每一粒都有名字。試著把放大鏡從藍眼睛移到下眼瞼。同一行字，大小沒變，顏色一換，就從眼珠走到了皮膚上。
+        - 有一種詩叫「具象詩」。讀這樣的詩，還得看字在紙上怎麼排列。這裡，兩種讀法偏偏彼此為難。站遠些，千千萬萬個人合力托起皇帝的面容。走近些，好好讀完一個人的名字，皇帝的臉就缺了一角。
+    - heading: 記得一個人，從哪裡說起？
+      paragraphs:
+        - 《沙丘》的故事裡，軍隊以保羅之名征戰。要是請一個人說說自己的父親，他會從哪一場戰役說起？畫裡有個人說，父親走到哪裡，就順手把哪裡的椅子修好。看看那些修好的椅子，便知道他去過什麼地方。
+        - 每一千個名字，只有一個人能說上幾句話。打開「All 61 memories」，從上往下讀每段回憶的第一個英文字母。這種寫法，和中文的藏頭詩相通。六十一個人，終於能合起來說一句話。
+  reveal:
+    heading: 讀出六十一個字母藏著的話
+    paragraphs:
+      - 「如果你還看得清他的臉，就站得太遠了。再走近些，才讀得到我們的名字。」
+  process: 六萬一千個名字和六十一段回憶，都是為這件作品虛構的。人名排成七百九十三行，每個字母都從一幅 AI 生成的肖像上取走一點顏色。等到最後一個字母落定，那張臉也就回來了。這件作品與《沙丘》電影製作方無關。
+references:
+  - source: Academy of American Poets
+    en: Reading concrete poetry
+    zh: 怎麼讀具象詩
+    url: https://poets.org/glossary/concretepoetry
+  - source: Poetry Foundation
+    en: What is an acrostic?
+    zh: 英文詩裡的藏頭寫法
+    url: https://www.poetryfoundation.org/education/glossary/acrostic
 size: [1728, 2592]
 reader:
   en: Explore the portrait
   zh: 細看肖像
   hint:
     en: Drag across the portrait to read the names. Use the arrows to move between memories.
-    zh: 在肖像上拖動，細看每個名字。用左右方向鍵翻閱不同的回憶。
+    zh: 在畫面上拖曳，放大人名。按左右方向鍵，換一個人說話。
 editions:
   - { file: portrait.pdf, en: Typographic print, zh: 文字肖像 }
-  - { file: the-uncounted.pdf, en: The Uncounted · 61 memories, zh: 《未曾點算的人》 · 61 段回憶 }
+  - { file: the-uncounted.pdf, en: The Uncounted · 61 memories, zh: 《未被計入的人》 · 61 段回憶 }

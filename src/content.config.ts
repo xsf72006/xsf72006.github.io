@@ -62,12 +62,17 @@ const projects = defineCollection({
 });
 
 const pair = z.object({ en: z.string().min(1), zh: z.string().min(1) });
+const passage = z.object({
+  heading: z.string().min(1),
+  paragraphs: z.array(z.string().min(1)).min(1),
+});
 const label = z.object({
-  medium: z.string(),
-  alt: z.string(),
-  about: z.string(),
-  statement: z.string(),
-  process: z.string(),
+  medium: z.string().min(1),
+  alt: z.string().min(1),
+  about: z.string().min(1),
+  essay: z.array(passage).min(1),
+  reveal: passage.optional(),
+  process: z.string().min(1),
 });
 const file = z.string().regex(/^[a-z0-9][a-z0-9-]*\.(webp|mp4|pdf|svg|glb|usdz)$/);
 const edition = pair.extend({ file });
@@ -82,6 +87,10 @@ const gallery = defineCollection({
     original: z.object({ lang: z.string(), title: z.string(), note: z.string().optional() }).optional(),
     en: label,
     zh: label,
+    references: z.array(pair.extend({
+      source: z.string().min(1),
+      url: z.url().startsWith('https://'),
+    })).default([]),
     size: z.tuple([z.number().int().positive(), z.number().int().positive()]),
     reader: pair.extend({ hint: pair }).optional(),
     film: edition.extend({ poster: file.optional(), loop: z.boolean().default(false) }).optional(),

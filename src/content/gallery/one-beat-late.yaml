@@ -1,7 +1,7 @@
 draft: false
 order: 6
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: One Beat Late
   zh: 慢一拍
@@ -11,22 +11,49 @@ original:
   note: 까치가 지휘봉을 내릴 때마다 호랑이는 꼭 한 박자씩 늦는다.
 en:
   medium: Paper animation disc
-  alt: A wide-eyed tiger looks up at a magpie perched on his head with a baton in its beak.
-  about: A pair from Korean folk painting meet for a music lesson on a silent paper record. The magpie conducts. The tiger comes in one beat late.
-  statement: I gave the tiger the part of the pupil. It takes courage to be bad at something and start again in front of your teacher.
-  process: I used AI to evoke torn mulberry paper on the sleeve. For the disc, I drew twelve poses in vector shapes, designed to come alive in a mirror.
+  alt: A magpie stands between a tiger’s ears, a baton in its beak. Both of the tiger’s eyes strain upwards.
+  about: The magpie thinks the tiger can do better. The tiger is doing his best.
+  essay:
+    - heading: Who is in charge here?
+      paragraphs:
+        - On the record sleeve, the tiger barely fits inside the square. His whiskers run off both edges. The magpie could fit between his eyebrows. Yet every ounce of the tiger’s attention is fixed on the tiny stick in the bird’s beak.
+        - This unlikely pair often turn up together in Korean folk painting, or minhwa. A tiger could guard a household and still be funny. In some pictures a magpie appears to scold the great beast. Put a baton in its beak and you have a music teacher.
+    - heading: How to draw a late note
+      paragraphs:
+        - Follow one pair of animals on the moving disc. Each turn has twelve drawings and four beats. The baton comes down on drawing four. The tiger answers on drawing seven. Those three drawings of anxious waiting are exactly one beat.
+        - The paper version borrows a nineteenth-century optical toy, the phenakistoscope. Face the pictures towards a mirror, spin the disc and look through the slots. Each slot lets you glimpse a slightly different pose in almost the same place.
+        - The tiger comes in a beat late, every time. He’s always on time for the next lesson.
+  process: The AI-generated sleeve borrows the fuzzy edges of torn Korean mulberry paper. For the disc, the model drew the tiger and magpie again in twelve poses using simple curves. The screen version slows the movement and keeps the centre label still. The whole music lesson plays out in silence.
 zh:
-  medium: 紙製動畫轉盤
-  alt: 老虎瞪圓雙眼往上望，頭頂站着一隻喜鵲，嘴裏銜着指揮棒。
-  about: 這張無聲的紙唱片，給韓國民畫裏的老虎安排了一堂音樂課。喜鵲打拍子，老虎總是慢一拍。
-  statement: 我讓老虎當學生。學得不好，還要當着老師的面從頭再來，得有點勇氣。
-  process: 我用人工智能模仿桑皮紙撕開的質感，設計唱片封套。再用向量圖畫出十二個動作，沿轉盤排成一圈，讓人透過窄縫看鏡裏的動畫。
+  medium: 紙上動畫轉盤
+  alt: 喜鵲站在老虎兩耳之間，嘴裡銜著指揮棒。老虎睜圓了眼，兩顆眼珠拼命往上瞧。
+  about: 喜鵲覺得老虎還可以再努力一點。老虎已經很努力了。
+  essay:
+    - heading: 這裡誰說了算？
+      paragraphs:
+        - 唱片封套差一點裝不下這張虎臉，兩邊鬍子都伸到畫外去了。喜鵲呢？兩道眉毛中間，差不多就夠牠站了。可老虎渾身上下的力氣，眼下全用來盯著鳥嘴裡那根小棒子。
+        - 在韓國民間繪畫「民畫」（민화）裡，虎和鵲是老搭檔。老虎有鎮宅的威風，畫家也愛逗牠。有些畫裡，樹梢上的小鳥彷彿正數落底下那頭大老虎。給喜鵲一根指揮棒，這堂課就能開始了。
+    - heading: 慢一拍，要畫幾張？
+      paragraphs:
+        - 挑一組師生盯著看。轉盤一圈有十二幅畫，分成四拍。第四幅，指揮棒落下。第七幅，老虎才跟上。中間差了三格，剛剛好一拍。
+        - 紙本借用了十九世紀的一種光學玩具，叫「費納奇鏡」。把有圖的那面朝向鏡子，轉動圓盤，透過邊上的窄縫往鏡中看。每道縫只讓眼睛瞧見一瞬。下一瞬，同一個地方的虎，神情已經有點不同了。
+        - 最可愛的是，牠明明知道自己慢了，下一圈，還是準時回來上課。
+  process: 封套上的虎與鵲，輪廓有一圈細細的毛邊。這是 AI 模擬韓國桑皮紙撕開時露出的纖維。到了轉盤上，這對師生又化成了簡單的線條，十二個姿勢排成一圈。網頁版放慢了動作，中央的標籤靜止不動。整堂音樂課，沒有一點聲音。
+references:
+  - source: Philadelphia Museum of Art
+    en: The tiger and magpie in Korean folk painting
+    zh: 韓國民畫裡的虎與鵲
+    url: https://www.philamuseum.org/exhibitions/fantastical-creatures-of-asia
+  - source: Science Museum Group
+    en: A spinning disc from the 1830s
+    zh: 十九世紀的動畫轉盤
+    url: https://collection.sciencemuseumgroup.org.uk/objects/co8084522/phenakistoscope-disc
 size: [1254, 1254]
 film:
   file: disc.mp4
   poster: record.webp
   en: The disc in motion · Silent loop
-  zh: 轉動中的紙唱片 · 無聲循環播放
+  zh: 紙唱片動畫 · 無聲循環播放
   loop: true
 editions:
-  - { file: disc.pdf, en: Print the sleeve and disc, zh: 印製封套及紙唱片 }
+  - { file: disc.pdf, en: Print the sleeve and disc, zh: 封套與紙唱片印刷檔 }

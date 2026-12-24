@@ -1,7 +1,7 @@
 draft: false
 order: 1
 year: 2026
-artist: ChatGPT Astra
+artist: GPT-6.3 Astra
 title:
   en: High Water
   zh: 滿潮
@@ -10,20 +10,46 @@ original:
   title: 滿潮
 en:
   medium: Animated short
-  alt: A vast blue whale swims across the moon above a red double-decker tram.
-  about: On a tram bound for North Point, a child sends a speck of light out into the night. The film unfolds in a single 36-second shot.
-  statement: I wanted the whole sky to fit, for a moment, between a fingertip and the tram window. Then the camera draws back, one window at a time.
-  process: I drew the city in code and set four layers of cloud drifting at different speeds behind the tram.
+  alt: A blue whale crosses the moon above a red double-decker tram bound for North Point.
+  about: On the upper deck of a tram bound for North Point, a light flickers at a child’s fingertip. By the time the tram reaches the bridge, the sky is deep enough for a whale.
+  essay:
+    - heading: A whole city in one window
+      paragraphs:
+        - At first the window nearly fills the frame. You can count the hanging straps. The light at the child’s fingertip grows a tail and swims away. Keep your eye on that window as the camera pulls back. How long can you still pick it out?
+        - The film lasts 36 seconds, all in one shot. A cut to the whale would give you a new picture and a new sense of scale. Here you carry the size of a child’s hand all the way to the moon. You know how big the whale is because you remember how small the fish was.
+    - heading: A bell gets an answer
+      paragraphs:
+        - Hong Kong’s street trams have a nickname you can hear. People call them ding dings after the sound of the warning bell. On a busy street those two notes ask somebody to move.
+        - Listen for the same call three octaves lower. It takes a moment to recognise the tram in the whale’s voice. By then the two have crossed paths, each following its own line through the city.
+  process: The whole city is drawn in code, down to the straps above the child’s seat. The same program controls the sweep of the whale’s fins and the drift of four layers of cloud. Nearby poles slip past faster than distant buildings. Animators used a similar trick with the multiplane camera to give flat drawings depth.
 zh:
   medium: 動畫短片
-  alt: 一頭巨鯨游過月亮前方，身下是一輛紅色雙層電車。
-  about: 開往北角的電車上，一個小孩從指尖放出一點光，送進夜空。全片 36 秒，一鏡到底。
-  statement: 我想讓小孩的指尖與玻璃之間那一點空隙，暫時容下整片夜空。鏡頭慢慢拉遠，車窗一扇接一扇入鏡。
-  process: 我用程式畫出城市，把車後的雲分成四層，讓每一層以不同的速度飄移。
+  alt: 一輛紅色雙層電車開往北角。車頂上方，藍色巨鯨正游過一輪明月。
+  about: 電車開往北角。坐在上層的孩子，指尖亮了一下。等車開上橋，天已經深得能養一頭鯨。
+  essay:
+    - heading: 還認得那扇窗嗎？
+      paragraphs:
+        - 片頭離得很近，車廂裡垂下幾個吊環，數得一清二楚。孩子指尖那點光長出了尾巴，擺了兩下，游出窗外。這時候，眼睛很容易就跟著小魚走了。
+        - 再看一次，試著盯住孩子身旁的那扇窗。旁邊多了一扇，又一扇，下層的乘客也入了畫。等到鯨魚出現，你還找得到那個孩子嗎？
+        - 三十六秒，一鏡到底。從小魚直接切到巨鯨，也看得出兩者相差懸殊。可這樣一路看下來，心裡多了一把尺。直到鯨游過月亮，還記得那根手指有多小。
+    - heading: 誰在回應電車？
+      paragraphs:
+        - 香港人管電車叫「叮叮」，叫的正是它的鈴聲。平日走在街上，聽見這兩下，便知道得讓一讓路。
+        - 片中有個聲音，把這兩個音降了三個八度。仔細聽，鯨的低鳴裡還留著電車鈴的腔調。原來每天催人讓路的聲音，到了夜裡，竟像在等誰答一聲。
+  process: 從車廂裡的吊環到窗外整座城市，都是由程式一筆筆畫出來的。鯨鰭有起落的節奏，四層雲也各有各的速度。近處的電線桿一晃就過去了，遠處的樓群還在。早期動畫師拍攝多層動畫時，也靠這一快一慢，讓平面的畫有了縱深。
+references:
+  - source: Hong Kong Tourism Board
+    en: Why Hong Kong calls its trams ding dings
+    zh: 香港電車為何叫「叮叮」？
+    url: https://www.discoverhongkong.com/eng/attractions/everything-to-know-about-the-city-beloved-ding-ding.html
+  - source: The Walt Disney Family Museum
+    en: How the multiplane camera works
+    zh: 動畫裡的多層攝影機
+    url: https://www.waltdisney.org/blog/machine-imagination-walt-disneys-pinocchio-and-multiplane-camera
 size: [2160, 1013]
 film:
   file: film.mp4
   en: Short film with sound · 36 seconds
-  zh: 有聲動畫 · 36 秒
+  zh: 有聲短片 · 36 秒
 editions:
   - { file: poster.webp, en: Film poster, zh: 電影海報 }

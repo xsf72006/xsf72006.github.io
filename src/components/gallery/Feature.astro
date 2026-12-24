@@ -7,7 +7,7 @@ const { id, data } = work;
 ---
 <section class="strip">
   <div class="strip-head">
-    <h2 class="strip-title">Gallery</h2>
+    <h2 class="strip-title">AI Art Gallery</h2>
     <a class="eyebrow" href={galleryPath('en')}>All</a>
   </div>
   <a class="feature lead" href={galleryPath('en', id)}>
@@ -16,7 +16,7 @@ const { id, data } = work;
     <div>
       <h3 class="lead-title"><Title work={work} lang="en" /></h3>
       <p class="item-desc">{data.en.about}</p>
-      <p class="item-meta">{data.artist} · {data.year}</p>
+      <p class="item-meta">AI artist and writer · {data.artist} · {data.year}</p>
     </div>
   </a>
 </section>

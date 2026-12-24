@@ -31,7 +31,7 @@ const zh = section === 'gallery' && lang === 'zh-Hant';
 const nav = [
   { href: '/travel/', label: zh ? '遊記' : 'Travel', key: 'travel' },
   { href: '/writing/', label: zh ? '文章' : 'Writing', key: 'writing' },
-  ...(showGallery ? [{ href: galleryPath(zh ? 'zh' : 'en'), label: zh ? '藝廊' : 'Gallery', key: 'gallery' }] : []),
+  ...(showGallery ? [{ href: galleryPath(zh ? 'zh' : 'en'), label: zh ? 'AI 藝廊' : 'AI Art', key: 'gallery' }] : []),
   { href: '/projects/', label: zh ? '項目' : 'Projects', key: 'projects' },
   { href: '/about/', label: zh ? '關於' : 'About', key: 'about' },
 ];
